@@ -3,8 +3,6 @@ import Footer from '../components/Footer';
 import Header from '../components/Header';
 
 export default function LittleAthleticsPage() {
-  const registrationsOpen = false;
-
   return (
     <>
       <Header />
@@ -26,8 +24,7 @@ export default function LittleAthleticsPage() {
       <section className="max-w-6xl mx-auto px-4 py-16 text-[#102A43] space-y-8 text-lg">
 
         <p>
-          Run The Loop is excited to be teaming up with{' '}
-          <strong>Little Athletics South Australia</strong> to bring
+          Run The Loop is excited to be teaming up with Little Athletics South Australia to bring
           two dedicated races for younger runners to the Uni Loop
           in January 2027!
         </p>
@@ -135,54 +132,30 @@ export default function LittleAthleticsPage() {
             in each of the 1km and 2.2km races will receive
             a <strong>Run The Loop medal</strong>.
           </p>
-
-          <p className="mt-3">
-            Every participant will also receive a finisher pin
-            to celebrate their achievement!
-          </p>
         </section>
 
-        {/* REGISTRATION */}
-        <section className="pt-8 border-t border-gray-200 text-center">
-          <h2 className="text-2xl font-bold mb-4">
-            How to Enter
-          </h2>
+        
+{/* REGISTRATION */}
+<section className="pt-8 border-t border-gray-200 text-center">
+  <h2 className="text-2xl font-bold mb-4">
+    How to Enter
+  </h2>
 
-          <p className="mb-4">
-            Registrations for the Little Athletics races will
-            be managed through <strong>Little Athletics SA</strong>{' '}
-            using ResultsHQ.
-          </p>
+  <p className="mb-4">
+    Registrations for the Little Athletics races are now open
+    through <strong>Little Athletics SA</strong> using ResultsHQ.
+  </p>
 
-          {!registrationsOpen && (
-            <p className="font-semibold text-[#007F68] mb-4">
-              Registrations opening soon!
-            </p>
-          )}
+  <a
+    href="https://resultshq.com.au/login"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-block bg-[#00B28A] text-white font-bold px-8 py-4 rounded-lg hover:bg-[#008F70] transition"
+  >
+    Register via ResultsHQ
+  </a>
+</section>
 
-          {registrationsOpen ? (
-            <a
-              href="https://resultshq.com.au/login"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block bg-[#00B28A] text-white font-bold px-8 py-4 rounded-lg hover:bg-[#008F70] transition"
-            >
-              Register via ResultsHQ
-            </a>
-          ) : (
-            <span
-              aria-disabled="true"
-              className="inline-block bg-gray-400 text-white font-bold px-8 py-4 rounded-lg cursor-not-allowed"
-            >
-              Register via ResultsHQ — Coming Soon
-            </span>
-          )}
-
-          <p className="text-sm text-gray-600 mt-4">
-            Entries will be available through the
-            Little Athletics SA registration system.
-          </p>
-        </section>
 
         {/* EVENT ATMOSPHERE */}
         <p className="pt-4">
