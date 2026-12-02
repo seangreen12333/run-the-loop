@@ -50,7 +50,7 @@ export default function JuniorRacePage() {
 
           <ul className="list-disc list-inside space-y-2">
             <li>
-              <strong>1st place:</strong> $100<sup>*</sup>
+              <strong>1st place:</strong> $250 RunDNA Voucher
             </li>
             <li>
               <strong>2nd place:</strong> $50<sup>*</sup>
@@ -59,7 +59,13 @@ export default function JuniorRacePage() {
               <strong>3rd place:</strong> $30<sup>*</sup>
             </li>
           </ul>
-
+        
+          <img
+            src="/rundna.png"
+            alt="RunDNA"
+            className="mt-4 h-14 w-auto max-w-full object-contain"
+          />
+              
           <p className="text-sm italic text-gray-600 mt-3">
             <sup>*</sup> Prizes may be awarded in the form of
             vouchers of equivalent value.
