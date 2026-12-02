@@ -43,7 +43,32 @@ export default function SeededRacesPage() {
               The top three male and females in each race will receive a{' '}
               <strong>Run The Loop Medal</strong>.
             </li>
+            <li>
+              Enter the random draw to win one of three <strong>$100 vouchers</strong>{' '}
+              from <strong>One Running</strong>.
+            </li>
+            <li>
+              Random prizes from <strong>Oxenberry Farm</strong> (18+).
+            </li>
           </ul>
+
+          <div className="grid grid-cols-3 items-center justify-items-center gap-4 py-6 sm:gap-10">
+            <img
+              src="/bridging-barriers.png"
+              alt="Bridging Barriers"
+              className="h-16 w-full max-w-[180px] object-contain sm:h-24"
+            />
+            <img
+              src="/one-running.png"
+              alt="One Running"
+              className="h-16 w-full max-w-[180px] object-contain sm:h-24"
+            />
+            <img
+              src="/ox.jpg"
+              alt="Oxenberry Farm"
+              className="h-16 w-full max-w-[180px] object-contain sm:h-24"
+            />
+          </div>
 
           <p>
             The Loop is as much about community as it is about racing. Bring family and friends to cheer, or stay around
