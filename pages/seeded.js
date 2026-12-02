@@ -54,7 +54,7 @@ export default function SeededRacesPage() {
 
           <div className="grid grid-cols-3 items-center justify-items-center gap-4 py-6 sm:gap-10">
             <img
-              src="/bridging-barriers.png"
+              src="/BB LOGO DARK BLUE (3).png"
               alt="Bridging Barriers"
               className="h-16 w-full max-w-[180px] object-contain sm:h-24"
             />
