@@ -59,7 +59,7 @@ export default function SeededRacesPage() {
               className="h-16 w-full max-w-[180px] object-contain sm:h-24"
             />
             <img
-              src="/one-running.png"
+              src="/OneRunningLogo.png"
               alt="One Running"
               className="h-16 w-full max-w-[180px] object-contain sm:h-24"
             />
