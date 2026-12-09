@@ -329,7 +329,7 @@ export default function Home() {
 
                 <a href="https://fixxnutrition.com/" target="_blank" rel="noreferrer">
                   <img src="/FIxx Logo white .png" alt="FIxx"
-                       className="h-24 md:h-28 w-auto object-contain shrink-0" />
+                       className="h-48 md:h-56 w-auto object-contain shrink-0" />
                 </a>
               </div>
             ))}
