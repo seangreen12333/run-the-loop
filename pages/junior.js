@@ -50,21 +50,28 @@ export default function JuniorRacePage() {
 
           <ul className="list-disc list-inside space-y-2">
             <li>
-              <strong>1st place:</strong> $250 RunDNA Voucher
+              <strong>1st place:</strong> $250 RunDNA Voucher + FIXX Nutrition prizes
             </li>
             <li>
-              <strong>2nd place:</strong> $50<sup>*</sup>
+              <strong>2nd place:</strong> $50<sup>*</sup> + FIXX Nutrition prizes
             </li>
             <li>
-              <strong>3rd place:</strong> $30<sup>*</sup>
+              <strong>3rd place:</strong> $30<sup>*</sup> + FIXX Nutrition prizes
             </li>
           </ul>
         
-          <img
-            src="/rundna.png"
-            alt="RunDNA"
-            className="mt-4 h-14 w-auto max-w-full object-contain"
-          />
+          <div className="mt-4 flex items-center gap-6">
+  <img
+    src="/rundna.png"
+    alt="RunDNA"
+    className="h-14 w-auto max-w-[45%] object-contain"
+  />
+  <img
+    src="/FIXX BLACK LOGO.png"
+    alt="FIXX Nutrition"
+    className="h-14 w-auto max-w-[45%] object-contain"
+  />
+</div>
               
           <p className="text-sm italic text-gray-600 mt-3">
             <sup>*</sup> Prizes may be awarded in the form of
