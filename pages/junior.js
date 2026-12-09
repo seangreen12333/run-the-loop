@@ -60,17 +60,19 @@ export default function JuniorRacePage() {
             </li>
           </ul>
         
-          <div className="mt-4 flex items-center gap-6">
+         <div className="mt-4 flex items-center gap-4 sm:gap-6">
   <img
     src="/rundna.png"
     alt="RunDNA"
     className="h-14 w-auto max-w-[45%] object-contain"
   />
-  <img
-    src="/FIXX BLACK LOGO.png"
-    alt="FIXX Nutrition"
-    className="h-14 w-auto max-w-[45%] object-contain"
-  />
+  <div className="flex h-14 w-28 items-center justify-center overflow-hidden">
+    <img
+      src="/FIXX BLACK LOGO.png"
+      alt="FIXX Nutrition"
+      className="h-full w-full scale-[2.5] object-contain"
+    />
+  </div>
 </div>
               
           <p className="text-sm italic text-gray-600 mt-3">
