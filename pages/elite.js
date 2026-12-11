@@ -190,6 +190,30 @@ export default function EliteRacesPage() {
         <p className="text-lg mt-4">Think you&apos;ve got what it takes? Time to conquer the Loop.</p>
       </section>
 
+{/* ELITE RACE PARTNERS */}
+<section className="max-w-5xl mx-auto px-6 pb-12 pt-4">
+  <div className="grid grid-cols-3 items-center justify-items-center gap-6 sm:gap-12">
+
+    <img
+      src="/sponsor1.png"
+      alt="Athletics SA"
+      className="h-16 w-full max-w-[200px] object-contain sm:h-24"
+    />
+
+    <img
+      src="/BB LOGO DARK BLUE (3).png"
+      alt="Bridging Barriers"
+      className="h-16 w-full max-w-[200px] object-contain sm:h-24"
+    />
+
+    <img
+      src="/RTT_2026.png"
+      alt="Run The Tan"
+      className="h-16 w-full max-w-[200px] object-contain sm:h-24"
+    />
+
+  </div>
+</section>
       <Footer />
     </>
   );
