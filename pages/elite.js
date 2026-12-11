@@ -195,7 +195,7 @@ export default function EliteRacesPage() {
   <div className="grid grid-cols-3 items-center justify-items-center gap-6 sm:gap-12">
 
     <img
-      src="/elite.png"
+      src="/unnamed.png"
       alt="Athletics SA"
       className="h-16 w-full max-w-[200px] object-contain sm:h-24"
     />
