@@ -44,7 +44,7 @@ export default function EliteRacesPage() {
             </p>
             <ul className="list-disc list-inside space-y-2 text-lg text-gray-800">
               <li>
-                <strong>1st place:</strong> $500 + Free Run The Tan Entry
+                <strong>1st place:</strong> $500 + Run The Tan Entry
               </li>
               <li>
                 <strong>2nd place:</strong> $350
