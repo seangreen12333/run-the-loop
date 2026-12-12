@@ -50,6 +50,9 @@ export default function SeededRacesPage() {
             <li>
               Random prizes from <strong>Oxenberry Farm</strong> (18+) and <strong>FIXX Nutrition</strong>
             </li>
+            <li>
+              Six free <strong>City Bay 2027</strong> entries
+            </li>
           </ul>
 
           <div className="grid grid-cols-2 items-center justify-items-center gap-4 py-6 sm:grid-cols-4 sm:gap-10">
