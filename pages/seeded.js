@@ -132,8 +132,7 @@ export default function SeededRacesPage() {
                 </h3>
                 <p className="text-slate-800">
                   Entry comes with free refreshments, including fresh fruit, a BBQ{' '}
-                  <span className="italic">(pending fire restrictions)</span>, and everyone&apos;s
-                  favourite chocolate milk.
+                  <span className="italic">(pending fire restrictions)</span>, and FIXX Fuel X hydration.
                 </p>
               </div>
 
